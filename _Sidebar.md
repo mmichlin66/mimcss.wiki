@@ -1,5 +1,4 @@
-**Home**
-- [Overview](https://github.com/mmichlin66/mimcss/wiki/home)
+[**Home**](https://github.com/mmichlin66/mimcss/wiki/home)
 
 **Guide**
 
